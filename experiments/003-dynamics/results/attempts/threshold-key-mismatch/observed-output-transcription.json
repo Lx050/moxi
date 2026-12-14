@@ -1,0 +1,12 @@
+{
+  "experiment": "003-dynamics",
+  "input_sha256": "2b9d7667a6dcf2501ba1fdf71e1464a7ef42fa4cffdeb98fbda17645bc92c00c",
+  "metrics": {
+    "action_conditioned": { "one_step": 1.7518180964200855e-12, "h30": 2.1421864297862303e-11 },
+    "state_only_zero_action": { "one_step": 0.019173439021399293, "h30": 0.1756103186657769 },
+    "action_shuffled_within_training_split": { "one_step": 0.019144090872883265, "h30": 0.17540652336072582 },
+    "persistence_previous_state": { "one_step": 0.03698085996909164, "h30": null }
+  },
+  "gates": { "one_step": true, "h30": false, "beats_state_only_by_margin": true, "beats_shuffled_by_margin": true },
+  "outcome": "failed"
+}

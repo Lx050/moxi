@@ -1,0 +1,4 @@
+{"condition":"action_conditioned","one_step_normalized_rmse":1.7518180964200855e-12,"free_rollout_normalized_rmse":{"1":1.7752218781680275e-12,"5":8.323145656703089e-12,"15":1.6153938627955402e-11,"30":2.1421864297862303e-11}}
+{"condition":"state_only_zero_action","one_step_normalized_rmse":0.019173439021399293,"free_rollout_normalized_rmse":{"1":0.019300080710200822,"5":0.1208766126485596,"15":0.18618302464023104,"30":0.1756103186657769}}
+{"condition":"action_shuffled_within_training_split","one_step_normalized_rmse":0.019144090872883265,"free_rollout_normalized_rmse":{"1":0.019270668145864877,"5":0.12075535762944488,"15":0.1861327193398433,"30":0.17540652336072582}}
+{"condition":"persistence_previous_state","one_step_normalized_rmse":0.03698085996909164,"free_rollout_normalized_rmse":{"1":0.03675166718899599,"5":0.1512567216531528,"15":0.24523300171300474,"30":0.2342214643819195}}

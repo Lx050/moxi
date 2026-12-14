@@ -1,0 +1,28 @@
+{
+  "id": "003-dynamics",
+  "mechanism": "learn a linear action-conditioned one-step transition from synthetic ink state/action traces and test held-out free rollouts",
+  "novelty_key": "heldout-action-conditioned-transition-vs-state-only-and-shuffled-action-rollout",
+  "hypothesis": "A fitted transition using the current target and voice action will predict unseen trajectories better than state-only and action-shuffled controls, including at 30-step free rollout.",
+  "representation": "explicit hand-designed state; fitted linear transition is a predictive baseline, not a learned latent space or world model claim",
+  "data": {
+    "kind": "deterministic_synthetic_state_action_trajectories",
+    "train_seeds": "3100-3115",
+    "test_seeds": "9100-9115",
+    "steps_per_trajectory": 180,
+    "fps_equivalent": 30,
+    "action_schedule": "target changes every 15 frames; voice action changes every 10 frames",
+    "state": ["x", "y", "vx", "vy", "ink_density"],
+    "action": ["target_x", "target_y", "voice_energy_proxy"]
+  },
+  "conditions": ["action_conditioned", "state_only_zero_action", "action_shuffled_within_training_split", "persistence_previous_state"],
+  "metrics": ["one_step_normalized_rmse", "free_rollout_normalized_rmse_at_horizons_1_5_15_30", "per_trajectory_30_step_rmse"],
+  "thresholds": {
+    "action_conditioned_test_one_step_nrmse_max": 0.03,
+    "action_conditioned_test_h30_nrmse_max": 0.12,
+    "action_conditioned_h30_relative_improvement_vs_state_only_min": 0.5,
+    "action_conditioned_h30_relative_improvement_vs_shuffled_min": 0.5
+  },
+  "decision_rule": "Pass engineering hypothesis only if all four thresholds hold on the fixed held-out seeds. Otherwise preserve results and identify whether failure is immediate action attribution or rollout compounding. A passing result is still not evidence of a learned latent space, human response, real sensors, TouchDesigner, MediaPipe runtime, AIGC, or a general world model.",
+  "risks": ["synthetic dynamics are intentionally linear and may reward a matched model", "fixed seed family does not represent user behavior", "free-rollout error compounds and can obscure one-step attribution", "voice_energy_proxy is not physiological breathing or psychological state"],
+  "next_rule": "If action conditioning passes, add a held-out dynamics family or nonlinear disturbance test before expanding model claims. If it fails, diagnose action encoding versus rollout drift before changing the interaction design."
+}

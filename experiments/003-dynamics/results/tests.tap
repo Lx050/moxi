@@ -1,0 +1,24 @@
+
+> test
+> node --test tests/*.test.mjs
+
+✔ synthetic trajectories reproduce exactly for a fixed seed (2.550959ms)
+✔ fitted transition uses actions to predict held-out synthetic transitions (5.836708ms)
+✔ held-input state is sample-rate invariant (2.270167ms)
+✔ same input retains history while direct baseline is history independent (0.688041ms)
+✔ reject corrupt samples without mutating the previous state (0.316125ms)
+✔ all extreme input combinations remain bounded and converge (3.401708ms)
+✔ MediaPipe pose adapter rejects missing/occluded data and cancels translation (0.370833ms)
+✔ conditioning describes values without claiming model execution (0.173792ms)
+✔ OSC loopback receives correctly aligned address, type tag and big-endian float (4.4385ms)
+✔ tracking command sequence is deterministic and changes targets (1.124875ms)
+✔ direct mapping has zero tracking error and zero settling delay (1.183917ms)
+✔ larger time constants do not respond faster and every state remains bounded (0.696209ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 84.138708

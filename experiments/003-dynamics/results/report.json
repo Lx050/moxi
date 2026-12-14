@@ -1,0 +1,280 @@
+{
+  "experiment": "003-dynamics",
+  "executed_at": "2026-12-14T14:05:52.322Z",
+  "runtime": "v26.5.0",
+  "data_kind": "deterministic_synthetic_state_action_trajectories",
+  "input_sha256": "2b9d7667a6dcf2501ba1fdf71e1464a7ef42fa4cffdeb98fbda17645bc92c00c",
+  "source_sha256": {
+    "scripts/run-dynamics-experiment.mjs": "2bf66777d9c5c9901a150742f3bf7550f0da5849f38eeda34c9126a48f5c04bc",
+    "experiments/003-dynamics/protocol.json": "33deb341b4b186515b238e4e024cd2b835955f9b4effe966bcd809650639f704"
+  },
+  "split": {
+    "train_trajectories": 16,
+    "test_trajectories": 16,
+    "train_seeds": [
+      3100,
+      3115
+    ],
+    "test_seeds": [
+      9100,
+      9115
+    ],
+    "steps_per_trajectory": 180
+  },
+  "metrics": {
+    "action_conditioned": {
+      "one_step_normalized_rmse": 1.7518180964200855e-12,
+      "free_rollout_normalized_rmse": {
+        "1": 1.7752218781680275e-12,
+        "5": 8.323145656703089e-12,
+        "15": 1.6153938627955402e-11,
+        "30": 2.1421864297862303e-11
+      },
+      "per_trajectory_h30": [
+        {
+          "seed": 9100,
+          "nrmse": 1.1997940504626302e-11
+        },
+        {
+          "seed": 9101,
+          "nrmse": 1.1112131689393588e-11
+        },
+        {
+          "seed": 9102,
+          "nrmse": 1.7923997892592706e-11
+        },
+        {
+          "seed": 9103,
+          "nrmse": 2.6010183262486204e-11
+        },
+        {
+          "seed": 9104,
+          "nrmse": 1.3580450509224107e-11
+        },
+        {
+          "seed": 9105,
+          "nrmse": 1.4452403762388614e-11
+        },
+        {
+          "seed": 9106,
+          "nrmse": 2.9178090250502025e-11
+        },
+        {
+          "seed": 9107,
+          "nrmse": 3.4119608819240914e-11
+        },
+        {
+          "seed": 9108,
+          "nrmse": 1.5630083227056003e-11
+        },
+        {
+          "seed": 9109,
+          "nrmse": 2.086193895547322e-11
+        },
+        {
+          "seed": 9110,
+          "nrmse": 2.9576253176769406e-11
+        },
+        {
+          "seed": 9111,
+          "nrmse": 1.9705960172588844e-11
+        },
+        {
+          "seed": 9112,
+          "nrmse": 2.1621889687959518e-11
+        },
+        {
+          "seed": 9113,
+          "nrmse": 2.1393854920931833e-11
+        },
+        {
+          "seed": 9114,
+          "nrmse": 1.6273759072168508e-11
+        },
+        {
+          "seed": 9115,
+          "nrmse": 2.3144409228773325e-11
+        }
+      ]
+    },
+    "state_only_zero_action": {
+      "one_step_normalized_rmse": 0.019173439021399293,
+      "free_rollout_normalized_rmse": {
+        "1": 0.019300080710200822,
+        "5": 0.1208766126485596,
+        "15": 0.18618302464023104,
+        "30": 0.1756103186657769
+      },
+      "per_trajectory_h30": [
+        {
+          "seed": 9100,
+          "nrmse": 0.1720331901871824
+        },
+        {
+          "seed": 9101,
+          "nrmse": 0.15019748548405215
+        },
+        {
+          "seed": 9102,
+          "nrmse": 0.1759129750287362
+        },
+        {
+          "seed": 9103,
+          "nrmse": 0.18426370767716696
+        },
+        {
+          "seed": 9104,
+          "nrmse": 0.17159838459174523
+        },
+        {
+          "seed": 9105,
+          "nrmse": 0.15792771021621177
+        },
+        {
+          "seed": 9106,
+          "nrmse": 0.17682997450919208
+        },
+        {
+          "seed": 9107,
+          "nrmse": 0.21662056734301186
+        },
+        {
+          "seed": 9108,
+          "nrmse": 0.15306634786000334
+        },
+        {
+          "seed": 9109,
+          "nrmse": 0.20827197628933133
+        },
+        {
+          "seed": 9110,
+          "nrmse": 0.15350086726630371
+        },
+        {
+          "seed": 9111,
+          "nrmse": 0.1609007917865942
+        },
+        {
+          "seed": 9112,
+          "nrmse": 0.17488222753401936
+        },
+        {
+          "seed": 9113,
+          "nrmse": 0.1679769060736126
+        },
+        {
+          "seed": 9114,
+          "nrmse": 0.18908971642381578
+        },
+        {
+          "seed": 9115,
+          "nrmse": 0.18159574817813176
+        }
+      ]
+    },
+    "action_shuffled_within_training_split": {
+      "one_step_normalized_rmse": 0.019144090872883265,
+      "free_rollout_normalized_rmse": {
+        "1": 0.019270668145864877,
+        "5": 0.12075535762944488,
+        "15": 0.1861327193398433,
+        "30": 0.17540652336072582
+      },
+      "per_trajectory_h30": [
+        {
+          "seed": 9100,
+          "nrmse": 0.17024493189847079
+        },
+        {
+          "seed": 9101,
+          "nrmse": 0.14999773820288934
+        },
+        {
+          "seed": 9102,
+          "nrmse": 0.174776628607807
+        },
+        {
+          "seed": 9103,
+          "nrmse": 0.1856130388764503
+        },
+        {
+          "seed": 9104,
+          "nrmse": 0.1702365450757857
+        },
+        {
+          "seed": 9105,
+          "nrmse": 0.1589256844102767
+        },
+        {
+          "seed": 9106,
+          "nrmse": 0.1751005680458688
+        },
+        {
+          "seed": 9107,
+          "nrmse": 0.21580513264232049
+        },
+        {
+          "seed": 9108,
+          "nrmse": 0.1530662655587072
+        },
+        {
+          "seed": 9109,
+          "nrmse": 0.20803920228131018
+        },
+        {
+          "seed": 9110,
+          "nrmse": 0.15677794304170448
+        },
+        {
+          "seed": 9111,
+          "nrmse": 0.1578016133857297
+        },
+        {
+          "seed": 9112,
+          "nrmse": 0.1762730874170902
+        },
+        {
+          "seed": 9113,
+          "nrmse": 0.1671801349375012
+        },
+        {
+          "seed": 9114,
+          "nrmse": 0.18983766850148223
+        },
+        {
+          "seed": 9115,
+          "nrmse": 0.18187227590318822
+        }
+      ]
+    },
+    "persistence_previous_state": {
+      "one_step_normalized_rmse": 0.03698085996909164,
+      "free_rollout_normalized_rmse": {
+        "1": 0.03675166718899599,
+        "5": 0.1512567216531528,
+        "15": 0.24523300171300474,
+        "30": 0.2342214643819195
+      },
+      "per_trajectory_h30": null
+    }
+  },
+  "h30_relative_improvement": {
+    "vs_state_only": 0.9999999998780148,
+    "vs_action_shuffled": 0.999999999877873
+  },
+  "pre_registered_gates": {
+    "one_step": true,
+    "h30": true,
+    "beats_state_only_by_margin": true,
+    "beats_shuffled_by_margin": true
+  },
+  "engineering_hypothesis": "passed",
+  "limitations": [
+    "synthetic data only",
+    "linear dynamics intentionally match linear model class",
+    "no human, sensor, camera, TouchDesigner runtime, MediaPipe live inference, or AIGC generation",
+    "explicit state is not a learned latent representation",
+    "predictive baseline is not claimed as a general world model"
+  ],
+  "next_iteration": "Test generalization on a distinct nonlinear dynamics family before broader claims."
+}

@@ -1,0 +1,12 @@
+{
+  "attempt": "initial local run before accepting experiment output",
+  "status": "failed_gate_implementation",
+  "observed": {
+    "action_conditioned_h30_normalized_rmse": 2.1421864297862303e-11,
+    "expected_h30_gate": true,
+    "reported_h30_gate": false
+  },
+  "cause": "The runner read action_conditioned_h30_nrmse_max while the preregistered protocol key is action_conditioned_test_h30_nrmse_max. The resulting undefined comparison returned false.",
+  "resolution": "Corrected the lookup and reran the full npm test suite and experiment. The final accepted report is results/report.json.",
+  "note": "The first console output is preserved in the task execution history; the numeric values above were printed by that run before the source correction. No failed result was relabeled as a pass."
+}

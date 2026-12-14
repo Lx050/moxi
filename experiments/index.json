@@ -87,6 +87,32 @@
         "AIGC not called"
       ],
       "next": "Use passing scale 0.25 to train and test an action-conditioned transition predictor on held-out input sequences."
+    },
+    {
+      "id": "003-dynamics",
+      "date": "2026-12-14",
+      "mechanism": "linear action-conditioned state transition trained on synthetic traces with held-out free rollout",
+      "novelty_key": "heldout-action-conditioned-transition-vs-state-only-and-shuffled-action-rollout",
+      "status": "synthetic_predictive_baseline_passed_nonlinear_and_human_validation_pending",
+      "protocol": "experiments/003-dynamics/protocol.json",
+      "result": "experiments/003-dynamics/results/report.json",
+      "sensor_data": "deterministic_synthetic_only",
+      "summary_metrics": {
+        "action_conditioned_one_step_nrmse": 1.7518180964200855e-12,
+        "action_conditioned_h30_nrmse": 2.1421864297862303e-11,
+        "state_only_h30_nrmse": 0.1756103186657769,
+        "action_shuffled_h30_nrmse": 0.17540652336072582,
+        "persistence_h30_nrmse": 0.2342214643819195,
+        "pre_registered_gates_passed": 4
+      },
+      "limitations": [
+        "linear simulated dynamics intentionally match the fitted model class",
+        "not a learned latent representation",
+        "not a general world model",
+        "no human, physical sensor, TouchDesigner runtime, live MediaPipe, or AIGC generation validation",
+        "voice-energy proxy is synthetic and not a breathing or psychological measure"
+      ],
+      "next": "Test held-out generalization on a distinct nonlinear dynamics family and disturbances before expanding predictive-model claims."
     }
   ]
 }
